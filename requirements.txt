@@ -6,11 +6,11 @@
 #
 actionlint-py==1.7.12.25
     # via -r requirements.in
-boto3==1.43.114
+boto3==1.44.18
     # via
     #   -r requirements.in
     #   moto
-botocore==1.43.114
+botocore==1.44.19
     # via
     #   boto3
     #   moto
@@ -35,7 +35,7 @@ markupsafe==3.0.4
     # via werkzeug
 mock==5.2.0
     # via -r requirements.in
-moto==5.2.4
+moto==5.2.6
     # via -r requirements.in
 packaging==26.3
     # via pytest
@@ -47,7 +47,7 @@ pycparser==3.11
     # via cffi
 pygments==2.21.0
     # via pytest
-pytest==9.1.1
+pytest==9.2.0
     # via -r requirements.in
 python-dateutil==2.9.0.post0
     # via botocore
